@@ -1,0 +1,111 @@
+/* QualityForge ExtentReports theme */
+:root {
+  --qf-ink: #111827;
+  --qf-muted: #64748b;
+  --qf-surface: #ffffff;
+  --qf-panel: #f8fafc;
+  --qf-border: #dbe3ef;
+  --qf-blue: #2563eb;
+  --qf-teal: #0f766e;
+  --qf-green: #15803d;
+  --qf-red: #b91c1c;
+  --qf-amber: #b45309;
+}
+
+body,
+.layout {
+  background: var(--qf-panel) !important;
+  color: var(--qf-ink) !important;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
+  letter-spacing: 0 !important;
+}
+
+.header {
+  background: var(--qf-surface) !important;
+  border-bottom: 1px solid var(--qf-border) !important;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+}
+
+.header .title {
+  color: var(--qf-ink) !important;
+  font-size: 18px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0 !important;
+}
+
+.side-nav {
+  background: #0f172a !important;
+}
+
+.side-nav a {
+  color: #cbd5e1 !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+}
+
+.side-nav a.active,
+.side-nav a:hover {
+  background: rgba(37, 99, 235, 0.2) !important;
+  color: #ffffff !important;
+}
+
+.card,
+.dashboard-view .card,
+.table,
+table {
+  background: var(--qf-surface) !important;
+  border: 1px solid var(--qf-border) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.card .card-title,
+.table th,
+table th {
+  color: var(--qf-muted) !important;
+  font-weight: 800 !important;
+  letter-spacing: 0 !important;
+}
+
+.table td,
+table td {
+  color: var(--qf-ink) !important;
+  border-color: var(--qf-border) !important;
+}
+
+.badge,
+.status {
+  border-radius: 999px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0 !important;
+}
+
+.badge-success,
+.text-success,
+.status-pass {
+  color: var(--qf-green) !important;
+}
+
+.badge-danger,
+.text-danger,
+.status-fail {
+  color: var(--qf-red) !important;
+}
+
+.badge-warning,
+.text-warning,
+.status-skip {
+  color: var(--qf-amber) !important;
+}
+
+a {
+  color: var(--qf-blue) !important;
+  font-weight: 700 !important;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid var(--qf-border) !important;
+  border-radius: 6px !important;
+}

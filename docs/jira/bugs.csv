@@ -1,0 +1,127 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Due date,Votes,Description,Environment,Watchers,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Inward issue link (Defect),Inward issue link (Defect),Inward issue link (Defect),Inward issue link (Defect),Inward issue link (Test),Attachment,Attachment,Custom field (Development),Custom field (Issue color),Custom field (Rank),Sprint,Custom field (Start date),Custom field (Story point estimate),Custom field (Team),Custom field (Vulnerability),Status Category,Status Category Changed
+"""Add to Cart"" button is missing for specific ""In stock"" items on Category and Product Detail pages, preventing purchase.",SCRUM-211,10374,Bug,To Do,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Highest,,,,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 10:50 AM,15/Nov/25 3:19 PM,15/Nov/25 3:19 PM,,,0,"Environment:
+
+Operating System: Windows 11
+
+Browser: Brave Browser v1.84.139
+
+Screen Resolution: 1920x1080
+
+Steps to Reproduce (STR):
+
+Navigate to the ""Books"" category from the top navigation bar.
+
+Observe the product grid on the category page.
+
+Locate the product named ""Fiction EX"".
+
+Observe that the ""Add to cart"" button is missing for this product, while it is present for other products 
+
+Click on the ""Fiction EX"" product to open its Product Detail Page .
+
+Observe the product's purchasing options.
+
+Expected Result: As the product is listed as ""In stock,"" a functional ""Add to cart"" button should be visible on both the Category page (product grid) and the Product Detail Page, allowing the user to add the item to their cart.
+
+Actual Result: The ""Add to cart"" button is missing for the ""Fiction EX"" product in both locations .
+
+",,Project Owner,[redacted-account-id],,,,,,,,,,,,,,15/Nov/25 10:50 AM;[redacted-uuid];image-2025-11-15-10-50-36-938.png;[redacted-private-attachment-url],15/Nov/25 10:50 AM;[redacted-uuid];image-2025-11-15-10-50-38-556.png;[redacted-private-attachment-url],,,0|i0016f:,,,,,,To Do,15/Nov/25 10:50 AM
+"""Add to wishlist"" button is missing from Product Detail Page for specific items.",SCRUM-179,10342,Bug,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,,,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 9:00 AM,15/Nov/25 11:03 AM,15/Nov/25 11:01 AM,15/Nov/25 11:03 AM,,0,"*Environment:*
+
+* Operating System: Windows 11
+* Browser: Brave Browser v1.84.139
+* Screen Resolution: 1920x1080
+
+*Steps to Reproduce (STR):*
+
+# Navigate to the ""Books"" category.
+# Find and click on the product named ""Fiction"".
+# Observe the product options available next to the quantity selector.
+
+*Expected Result:* The Product Detail Page (PDP) should display four distinct action buttons: ""Add to cart,"" ""Add to wishlist,"" ""Email a friend,"" and ""Add to compare list.""
+
+*Actual Result:* The ""Add to wishlist"" button is missing from the Product Detail Page. Only the ""Add to cart,"" ""Email a friend,"" and ""Add to compare list"" buttons are displayed.",,Project Owner,[redacted-account-id],,,,,,,,,,,,,SCRUM-214,,,,,0|i000zr:,SCRUM Sprint 0,,,,,Done,15/Nov/25 11:03 AM
+"Product images are missing for all items in ""Computers > Accessories"" category.",SCRUM-178,10341,Bug,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,,,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 8:58 AM,15/Nov/25 10:59 AM,15/Nov/25 10:55 AM,15/Nov/25 10:59 AM,,0,"*Environment:*
+
+* Operating System: Windows 11
+* Browser: Brave Browser v1.84.139
+* Screen Resolution: 1920x1080
+* URL: https://demowebshop.tricentis.com 
+
+*Steps to Reproduce:*
+
+# Navigate to the ""Computers"" category using the top navigation bar.
+# Click on the ""Accessories"" sub-category from the left-hand navigation menu .
+# Observe the product grid displayed on the ""Accessories"" category page.
+# Click on any product from the grid to open its Product Detail Page .
+
+*Expected Result:*
+
+* On the Category Page: Each product in the grid should display its unique thumbnail image.
+* On the Product Detail Page: The main product image should display a high-quality, larger version of the product's image.
+
+*Actual Result:*
+
+* On the Category Page: All products display a generic ""NO IMAGE AVAILABLE"" placeholder image instead of their actual thumbnails.
+* On the Product Detail Page: The main image area also shows the ""NO IMAGE AVAILABLE"" placeholder, providing no visual information about the product to the user.",,Project Owner,[redacted-account-id],,,,,,,,,,,,,SCRUM-213,,,,,0|i000zj:,SCRUM Sprint 0,,,,,Done,15/Nov/25 10:59 AM
+"""Add to Cart"" button is missing for specific ""In stock"" items on Category and Product Detail pages, preventing purchase.",SCRUM-177,10340,Bug,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Highest,Done,,,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 8:55 AM,15/Nov/25 10:54 AM,15/Nov/25 10:54 AM,15/Nov/25 10:54 AM,,0,"* *Environment:*
+** *Operating System:* Windows 11
+** *Browser:* Brave Browser v1.84.139
+** *Screen Resolution:* 1920x1080
+* *Steps to Reproduce (STR):*
+
+# Navigate to the ""Books"" category from the top navigation bar.
+# Observe the product grid on the category page.
+# Locate the product named ""Fiction EX"".
+# Observe that the ""Add to cart"" button is missing for this product, while it is present for other products 
+# Click on the ""Fiction EX"" product to open its Product Detail Page .
+# Observe the product's purchasing options.
+
+*Expected Result:* As the product is listed as ""In stock,"" a functional ""Add to cart"" button should be visible on both the Category page (product grid) and the Product Detail Page, allowing the user to add the item to their cart.
+
+*Actual Result:* The ""Add to cart"" button is missing for the ""Fiction EX"" product in both locations .",,Project Owner,[redacted-account-id],,,,,,,,,,,,,SCRUM-212,,,,,0|i000zb:,SCRUM Sprint 0,,,,,Done,15/Nov/25 10:54 AM
+the review text break the field and go out it in review page ,SCRUM-161,10324,Bug,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Low,Done,,,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 7:49 AM,15/Nov/25 7:51 AM,15/Nov/25 10:44 AM,15/Nov/25 7:51 AM,,0,"1- Environment:
+Browser: Brave Browser v1.84.139
+Operating System: Windows 11
+Screen Resolution: 1920x1080
+Connection: WIFI connection
+
+2-step to reproduce 
+open demo web shop 
+open book section 
+choose book ""Computer and Internet""
+click ok ""Add you review""
+scroll down 
+
+expected result 
+each review in her field 
+
+actual result 
+the test out it's field ",,Project Owner,[redacted-account-id],,,,,,,,,SCRUM-160,SCRUM-159,,,,15/Nov/25 7:49 AM;[redacted-uuid];image-2025-11-15-07-49-43-638.png;[redacted-private-attachment-url],,,,0|i000vr:,SCRUM Sprint 0,,,,,Done,15/Nov/25 7:51 AM
+price should be changed in product page when selecting option with over price ,SCRUM-144,10275,Bug,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,High,Done,,,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 10:07 PM,15/Nov/25 10:54 AM,15/Nov/25 10:53 AM,15/Nov/25 8:21 AM,,0,"1- Environment:
+
+Browser: Brave Browser v1.84.139
+
+Operating System: Windows 11
+
+Screen Resolution: 1920x1080
+
+Connection: WIFI connection
+
+2- Steps to Reproduce:
+
+connect internet source 
+open demo web shop
+open computer category 
+open desktop category 
+choose to build your own chip comp.
+Verify that the initial displayed price is 800.00.
+when try to add any option that should add over price no change happen 
+
+3- Expected Result:
+
+The total product price should update automatically and instantly to over 800 depend on adds
+
+4- Actual Result:
+
+The price display  800.00 without changes",,Project Owner,[redacted-account-id],,,,,,,,,SCRUM-142,SCRUM-135,SCRUM-134,SCRUM-136,,14/Nov/25 10:07 PM;[redacted-uuid];image-2025-11-14-22-07-07-674.png;[redacted-private-attachment-url],,,,0|i000sn:,SCRUM Sprint 0,,,,,Done,15/Nov/25 8:21 AM

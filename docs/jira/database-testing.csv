@@ -1,0 +1,135 @@
+﻿Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Due date,Votes,Labels,Labels,Labels,Labels,Labels,Description,Environment,Watchers,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Inward issue link (Relates),Inward issue link (Relates),Inward issue link (Relates),Inward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Inward issue link (Test),Inward issue link (Test),Inward issue link (Test),Inward issue link (Test),Inward issue link (Test),Inward issue link (Test),Inward issue link (Test),Inward issue link (Test),Inward issue link (Test),Inward issue link (Test),Outward issue link (Test),Custom field (Development),Custom field (Issue color),Custom field (Rank),Sprint,Custom field (Start date),Custom field (Story point estimate),Custom field (Team),Custom field (Vulnerability),Status Category,Status Category Changed
+TC20 – Cart total is calculated correctly,SCRUM-132,10263,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 5:38 PM,15/Nov/25 7:12 AM,,,,0,,,,,,Objective: Verify that the cart total (sub-total) displayed in the UI equals the sum of ({{price * quantity}}) for all rows in {{oc_cart}}.,,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0|i000q7:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC19 – Cart items move to customer after login,SCRUM-131,10262,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 5:38 PM,15/Nov/25 7:12 AM,,,,0,,,,,,"Objective: Verify that when a guest with items in cart logs in, the rows in {{oc_cart}} are associated with the logged-in {{customer_id}} instead of {{customer_id = 0}}.",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0|i000pz:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC18 – Cart persists after page refresh,SCRUM-130,10261,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 5:38 PM,15/Nov/25 7:12 AM,,,,0,,,,,,Objective: Verify that cart items for a guest user remain in the UI and {{oc_cart}} after refreshing the page.,,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0|i000pr:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC17 – Add out-of-stock product to cart,SCRUM-129,10260,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 5:38 PM,15/Nov/25 7:12 AM,,,,0,,,,,,"Objective: Verify that an out-of-stock product cannot be added to the cart, and no new row is inserted into {{oc_cart}}.",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0|i000pj:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC16 – Quantity cannot be set below 1,SCRUM-128,10259,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 5:38 PM,15/Nov/25 7:12 AM,,,,0,,,,,,"Objective: Verify that setting quantity to 0 (or negative) is not allowed, and that {{oc_cart}} still keeps quantity ≥ 1.",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0|i000pb:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC15 – Update quantity from cart page,SCRUM-127,10258,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 5:38 PM,15/Nov/25 7:12 AM,,,,0,,,,,,Objective: Verify that updating quantity directly on the cart page updates the {{quantity}} field in {{oc_cart}}.,,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0|i000p3:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC14 – Remove product from cart,SCRUM-125,10256,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 5:38 PM,15/Nov/25 7:12 AM,,,,0,,,,,,"Objective: Verify that when a user removes an item from the cart, the corresponding row is deleted from {{oc_cart}}.",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0|i000on:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC13 – Add two different products to the cart,SCRUM-124,10255,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 5:38 PM,15/Nov/25 7:12 AM,,,,0,,,,,,Objective: Verify that a guest user can add two different products to the cart and that two separate rows are saved in {{oc_cart}} for the same session.,,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0|i000of:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC12 – Add multiple quantities of the same product,SCRUM-123,10254,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 5:37 PM,15/Nov/25 7:12 AM,,,,0,,,,,,Objective: Verify that increasing the quantity before adding to cart stores the correct quantity in {{oc_cart}} for a guest user.,,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0|i000o7:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC11 – Verify Adding a Single Product to Cart (Guest User),SCRUM-121,10252,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 5:11 PM,15/Nov/25 7:12 AM,,,,0,,,,,,"Objective: Verify that a guest user can add a single product to the cart from the product page, and that a new row is created in {{oc_cart}} with the correct data.",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0|i000nr:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+PC–CART–01 – OpenCart Cart Module Preconditions,SCRUM-120,10251,Precondition,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 5:08 PM,15/Nov/25 7:11 AM,,,,0,,,,,,"* XAMPP is running and both *Apache* & *MySQL* services are started successfully.
+* OpenCart local website is accessible at: [*http://localhost/opencart/*|http://localhost/opencart/]
+* MySQL Workbench is connected to the local database instance.
+* Database *opencartdb* exists, up to date, and contains all cart-related tables (e.g., {{oc_product}}, {{oc_cart}}, {{oc_customer}}).
+* At least *one active product* exists in the catalog with {{status = 1}}.
+* Browser cache and cookies cleared before executing each test.
+* Cart must be *empty before every test case execution* (for guests: clear browser session / for logged users: ensure {{oc_cart}} has no entries).
+* JavaScript validation on the frontend is enabled (required for quantity validation).
+* Popup notifications (success/error messages) are not blocked by the browser.
+* A valid registered customer is available for login-related cart tests:
+** *Email:* [redacted-email]
+** *Password:* [redacted-password]
+* Admin settings (taxes, coupons, discounts) are disabled during Cart testing to keep total price results stable and predictable.
+* Product stock levels are updated:
+** At least 1 product with stock > 5
+** Optional: 1 product with stock = 0 (for out-of-stock test case)",,QA Engineer,[redacted-account-id],,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0|i0008l:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:11 AM
+TC10 – Login Fails When Email Does Not Exist,SCRUM-115,10246,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 4:19 PM,15/Nov/25 7:12 AM,,,,0,,,,,,This test verifies that the login fails and an error message appears when the user enters an email address that is not registered in the system.,,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,SCRUM-59,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SCRUM-59,,,0|i000mn:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC09 – Verify newsletter subscription is stored correctly in oc_customer table,SCRUM-114,10245,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 3:49 PM,15/Nov/25 7:12 AM,,,,0,,,,,,"*Objective:*
+Verify that when a new customer registers with the *“Subscribe”* option enabled, the customer record is created in the {{oc_customer}} table with the {{newsletter}} field set to {{1}}.",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,SCRUM-59,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SCRUM-59,,,0|i000mf:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC08 – Login Fails When Password Is Invalid,SCRUM-112,10243,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 3:38 PM,15/Nov/25 7:12 AM,,,,0,,,,,,"
+This test verifies that the system prevents customer registration when the email field is missing and displays the correct validation message.",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0|i000lz:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC07 – Verify user login succeeds using valid credentials,SCRUM-105,10236,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 3:05 PM,15/Nov/25 7:12 AM,,,,0,,,,,,"Objective:
+
+Verify that an existing user can successfully log in using valid credentials, and ensure that the correct customer record exists in the database without duplication.",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0|i000kf:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+Registration Module Test Execution,SCRUM-59,10188,Execution,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 4:30 AM,15/Nov/25 7:10 AM,,,,0,,,,,,"This Test Execution covers the full validation of the Registration Module
+including successful registration, validation errors, and database mapping.
+Execution was performed on:
+
+* Environment: Localhost (XAMPP)
+* Build Version: 1.0
+* Database: opencartdb (fresh state, no test accounts existed)
+* Browser: Google Chrome (latest version)",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-114,SCRUM-58,SCRUM-57,SCRUM-115,,,,,,,,,,,,,,,,,,,,,SCRUM-50,SCRUM-56,SCRUM-53,SCRUM-57,SCRUM-55,SCRUM-51,SCRUM-48,SCRUM-114,SCRUM-58,SCRUM-115,,,,0|i0008h:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:10 AM
+TC06 – Registration Succeeds When All Fields Are Valid,SCRUM-58,10187,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 4:21 AM,15/Nov/25 7:12 AM,,,,0,,,,,,"Objective:
+Verify that the customer registration process succeeds when all required fields are filled with valid data.  
+Ensure that the registration is completed without errors, the user is redirected to the success page, and a new customer record is created in the database (oc_customer table).",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,SCRUM-59,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SCRUM-59,,,0|i000af:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC05 – Registration Fails When Mandatory Fields Are Empty,SCRUM-57,10186,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 4:20 AM,15/Nov/25 7:12 AM,,,,0,,,,,,"Verify that the system prevents registration when mandatory fields are left empty and ensure no records are stored in the customer table.
+
+h2. ",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,SCRUM-59,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SCRUM-59,,,0|i000a7:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:12 AM
+TC04 – Registration Fails When Email Format Is Invalid,SCRUM-56,10185,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 3:57 AM,15/Nov/25 7:11 AM,,,,0,,,,,,Verify that the OpenCart registration form rejects invalid email formats and prevents inserting any invalid customer data into the {{oc_customer}} table.,,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SCRUM-59,,,0|i0009z:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:11 AM
+TC03 – Registration Fails When Password Is Less than 6 Characters,SCRUM-55,10184,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 3:57 AM,15/Nov/25 7:11 AM,,,,0,,,,,,"Verify that the OpenCart registration form prevents account creation when the password entered is less than 6 characters, and ensure no database record is inserted in the {{oc_customer}} table.",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SCRUM-59,,,0|i0009r:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:11 AM
+TC02 – Verify duplicate email registration is not allowed,SCRUM-53,10182,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 3:34 AM,15/Nov/25 7:11 AM,,,,0,,,,,,"*Objective:*
+To verify that OpenCart prevents creating a new customer account using an email that already exists in the {{oc_customer}} table, and that no duplicate records are inserted in the database.",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SCRUM-59,,,0|i0009b:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:11 AM
+PC01 – OpenCart local site and MySQL are up and running,SCRUM-51,10180,Precondition,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 2:26 AM,15/Nov/25 7:11 AM,,,,0,,,,,,"- XAMPP is running (Apache + MySQL services are started).
+- OpenCart local instance is accessible at: http://localhost/opencart/
+- MySQL Workbench is connected to the local instance.
+- Database ""opencartdb"" exists and is up to date.
+- The test email used in this case does NOT exist in oc_customer table before execution.
+",,QA Engineer,[redacted-account-id],,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SCRUM-59,,,0|i0008j:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:11 AM
+TC01 – Verify new customer registration is stored correctly in oc_customer table,SCRUM-50,10179,Test,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 2:17 AM,15/Nov/25 7:11 AM,,,,0,,,,,,"h3. Objective:
+Verify that when a new customer successfully registers from the OpenCart UI, a new record is created in the oc_customer table in the MySQL database (opencartdb) with the correct data.",,QA Engineer,[redacted-account-id],,,,,,,,,SCRUM-48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SCRUM-59,,,0|i0008n:,SCRUM Sprint 0,,,,,In Progress,15/Nov/25 7:11 AM
+Database coverage for OpenCart (MySQL),SCRUM-48,10177,Story,Database Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],14/Nov/25 1:45 AM,15/Nov/25 7:10 AM,,,,0,database-test,mysql,opencart,QA,registration-module,"As a QA Engineer,
+I want to validate that all user actions in the OpenCart UI
+are correctly stored and updated in the MySQL database (opencartdb),
+so that we ensure all backend data integrity.
+
+----
+
+h3. *Business Value*
+
+Ensures data integrity between OpenCart UI and MySQL database, improves system reliability, and prevents data inconsistencies across critical customer operations.
+
+----
+
+h3. *Acceptance Criteria*
+
+# *Registration*
+#* When a new customer registers, a record must be inserted into {{oc_customer}}.
+#* Duplicate emails must NOT be allowed.
+#* Invalid emails must NOT be accepted.
+#* Password must be validated (min 6 characters).
+# *Login*
+#* User login must succeed ONLY if email + password match existing record.
+#* Invalid password must show error and NOT create session.
+#* Non-existing email must show error.]
+# *Newsletter*
+#* Newsletter checkbox must update {{newsletter}} column in {{oc_customer}}.
+#* Subscribed users must have {{newsletter = 1}}.
+# *Database Layer*
+#* All actions must be stored in {{opencartdb}}.
+#* No direct DB corruption or duplicate rows allowed.
+#* All fields must follow correct MySQL validation.
+
+----
+
+h3. *Scope*
+
+* Customer Registration
+* Customer Login
+* Newsletter subscription
+* Database validation on MySQL (opencartdb)
+* UI validation for Registration & Login
+* Negative & Positive scenarios
+
+h3. *Out of Scope*
+
+* Checkout process
+* Payment Gateway
+* Admin Panel
+* API calls
+* Cart & Wishlist
+
+----
+
+h3. *Definition of Done (DoD)*
+
+* All test cases (positive + negative) are written and approved.
+* All test cases executed on OpenCart UI.
+* All database validations verified using MySQL.
+* Screenshots added for each test step.
+* No high/critical defects remain open.
+* Coverage confirmed for {{oc_customer}} table and related login tables.
+* Work item is linked to Epic and Test Execution task.
+
+----
+
+h3. *Non-Functional Requirements (NFR)*
+
+* All database operations must complete within *1 second*.
+* Registration and login pages must load within *2 seconds*.
+* System must prevent SQL injection and invalid DB operations.
+* MySQL must remain consistent after failed UI actions (no partial writes).
+* All test executions must be performed using the same environment version.
+
+----",,QA Engineer,[redacted-account-id],,,,,,,,,,,,,SCRUM-50,SCRUM-53,SCRUM-57,SCRUM-58,SCRUM-112,SCRUM-115,SCRUM-105,SCRUM-55,SCRUM-56,SCRUM-114,SCRUM-121,SCRUM-124,SCRUM-123,SCRUM-125,SCRUM-127,SCRUM-128,SCRUM-129,SCRUM-130,SCRUM-131,SCRUM-132,,,,,,,,,,,SCRUM-59,,,0|i00087:,SCRUM Sprint 0,,5.0,,,In Progress,15/Nov/25 7:10 AM

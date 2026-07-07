@@ -1,0 +1,8 @@
+flowchart TD
+    A[Test Scenario] --> B[Execute UI or API Action]
+    B --> C[Capture Expected Data]
+    C --> D[Run SQL Query]
+    D --> E{Database Matches Expected Result?}
+    E -->|Yes| F[Mark Test Passed]
+    E -->|No| G[Log Defect]
+    G --> H[Retest After Fix]

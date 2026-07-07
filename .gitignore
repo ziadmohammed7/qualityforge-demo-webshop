@@ -1,0 +1,29 @@
+# Build output
+target/
+*.class
+*.log
+
+# Test reports and generated evidence
+allure-results/
+allure-report/
+test-output/
+screenshots/
+extent-reports/
+
+# Local configuration and secrets
+.env
+config.properties
+src/test/resources/config.properties
+
+# IDE and OS files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Keep curated public screenshots under docs
+!docs/screenshots/
+!docs/screenshots/**

@@ -1,0 +1,12 @@
+stateDiagram-v2
+    [*] --> New
+    New --> Triaged
+    Triaged --> InProgress
+    InProgress --> Fixed
+    Fixed --> Retest
+    Retest --> Done
+    Retest --> Reopened
+    Reopened --> InProgress
+    Triaged --> Deferred
+    Deferred --> [*]
+    Done --> [*]

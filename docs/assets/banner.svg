@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">QualityForge - Demo Web Shop QA Automation Suite</title>
+  <desc id="desc">A clean QA portfolio banner with automation and testing labels.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="52%" stop-color="#12374a"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020617" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="360" rx="0" fill="url(#bg)"/>
+  <path d="M104 246 C218 176 317 259 428 191 C530 129 609 169 715 118 C855 51 1001 91 1186 48" fill="none" stroke="#67e8f9" stroke-width="3" opacity="0.55"/>
+  <g filter="url(#shadow)">
+    <rect x="88" y="72" width="1104" height="216" rx="8" fill="#ffffff" opacity="0.95"/>
+  </g>
+  <text x="128" y="139" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800">QualityForge - Demo Web Shop QA Automation Suite</text>
+  <text x="128" y="183" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="22">Manual Testing + UI Automation + API Testing + Database Testing + Jira + Reporting</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">
+    <rect x="128" y="220" width="104" height="38" rx="6" fill="#dcfce7"/>
+    <text x="151" y="245" fill="#166534">Selenium</text>
+    <rect x="248" y="220" width="92" height="38" rx="6" fill="#fee2e2"/>
+    <text x="269" y="245" fill="#991b1b">TestNG</text>
+    <rect x="356" y="220" width="86" height="38" rx="6" fill="#ffedd5"/>
+    <text x="378" y="245" fill="#9a3412">Maven</text>
+    <rect x="458" y="220" width="148" height="38" rx="6" fill="#e0e7ff"/>
+    <text x="481" y="245" fill="#3730a3">Manual Testing</text>
+    <rect x="622" y="220" width="118" height="38" rx="6" fill="#cffafe"/>
+    <text x="645" y="245" fill="#155e75">API Testing</text>
+    <rect x="756" y="220" width="166" height="38" rx="6" fill="#dbeafe"/>
+    <text x="779" y="245" fill="#1e40af">Database Testing</text>
+    <rect x="938" y="220" width="66" height="38" rx="6" fill="#fef3c7"/>
+    <text x="958" y="245" fill="#92400e">Jira</text>
+  </g>
+</svg>

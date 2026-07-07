@@ -1,0 +1,298 @@
+﻿Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Due date,Votes,Description,Environment,Watchers,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Outward issue link (Defect),Outward issue link (Test),Custom field (Development),Custom field (Issue color),Custom field (Rank),Sprint,Custom field (Start date),Custom field (Story point estimate),Custom field (Team),Custom field (Vulnerability),Status Category,Status Category Changed
+Continue After Order Success,SCRUM-208,10371,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 10:38 AM,15/Nov/25 10:42 AM,15/Nov/25 10:38 AM,15/Nov/25 10:42 AM,,0,"* Given I am on the ""Thank you"" page after a successful order
+* When I click the ""Continue"" button
+* Then I am navigated back to the store's homepage.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-206,,,0|i0015r:,SCRUM Sprint 0,,,,,Done,15/Nov/25 10:42 AM
+Successful Order Confirmation,SCRUM-207,10370,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 10:38 AM,15/Nov/25 10:42 AM,15/Nov/25 10:38 AM,15/Nov/25 10:42 AM,,0,"* Given I am on the ""6. Confirm Order"" page
+* And I have verified my Billing, Shipping, Payment, and Product details
+* When I click the ""Confirm"" button
+* Then the order is processed and saved in the system
+* And I am navigated to the ""Thank you"" page
+* And I see the success message: ""Your order has been successfully processed!""
+* And I am shown a unique ""Order number"".",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-206,,,0|i0015j:,SCRUM Sprint 0,,,,,Done,15/Nov/25 10:42 AM
+Acknowledge Cash On Delivery,SCRUM-204,10367,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 10:31 AM,15/Nov/25 10:34 AM,15/Nov/25 10:31 AM,15/Nov/25 10:34 AM,,0,"
+
+* Given I am on the ""5. Payment Information"" step (COD message)
+* When I click the ""Continue"" button
+* Then I am navigated to the ""6. Confirm Order"" step.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-199,,,0|i0014v:,SCRUM Sprint 0,,,,,Done,15/Nov/25 10:34 AM
+Submit Purchase Order Number,SCRUM-202,10365,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 10:27 AM,15/Nov/25 10:30 AM,15/Nov/25 10:28 AM,15/Nov/25 10:30 AM,,0,"
+
+* Given I am on the ""5. Payment Information"" step (PO Number form)
+* And I have entered a valid PO Number
+* When I click the ""Continue"" button
+* Then my PO number is saved
+* And I am navigated to the ""6. Confirm Order"" step.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-198,,,0|i00143:,SCRUM Sprint 0,,,,,Done,15/Nov/25 10:30 AM
+Submit Valid Credit Card Info,SCRUM-200,10363,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 10:21 AM,15/Nov/25 10:27 AM,15/Nov/25 10:21 AM,15/Nov/25 10:27 AM,,0,"* Given I am on the ""5. Payment Information"" step (Credit Card form)
+* And I have filled in all mandatory fields (Cardholder name, Card number, Expiration date, Card code) with valid information
+* When I click the ""Continue"" button
+* Then my payment information is saved
+* And I am navigated to the ""6. Confirm Order"" step.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-197,,,0|i0013v:,SCRUM Sprint 0,,,,,Done,15/Nov/25 10:27 AM
+"Proceed with ""Purchase Order""",SCRUM-193,10356,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 10:12 AM,15/Nov/25 10:18 AM,15/Nov/25 10:17 AM,15/Nov/25 10:18 AM,,0,"* Given I am on the ""4. Payment Method"" page
+* And I select ""Purchase Order""
+* When I click the ""Continue"" button
+* Then my choice is saved
+* And I am navigated to the ""5. Payment Information"" step
+* And the ""Payment Information"" step displays a field for ""PO Number"".",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-190,,,0|i0012v:,SCRUM Sprint 0,,,,,Done,15/Nov/25 10:18 AM
+"Proceed with ""Credit Card""",SCRUM-192,10355,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 10:12 AM,15/Nov/25 10:18 AM,15/Nov/25 10:15 AM,15/Nov/25 10:18 AM,,0,"* Given I am on the ""4. Payment Method"" page
+* And I select ""Credit Card""
+* When I click the ""Continue"" button
+* Then my choice is saved
+* And I am navigated to the ""5. Payment Information"" step
+* And the ""Payment Information"" step displays the credit card entry form.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-190,,,0|i0012n:,SCRUM Sprint 0,,,,,Done,15/Nov/25 10:18 AM
+"Proceed with ""Cash On Delivery""",SCRUM-191,10354,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 10:12 AM,15/Nov/25 10:18 AM,15/Nov/25 10:13 AM,15/Nov/25 10:18 AM,,0,"* Given I am on the ""4. Payment Method"" page
+* And I select ""Cash On Delivery (COD)""
+* When I click the ""Continue"" button
+* Then my choice is saved
+* And I am navigated to the ""5. Payment Information"" step
+* And the ""Payment Information"" step displays the message ""You will pay by COD"".",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-190,,,0|i0012f:,SCRUM Sprint 0,,,,,Done,15/Nov/25 10:18 AM
+Change Shipping Method,SCRUM-187,10350,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 10:01 AM,15/Nov/25 10:05 AM,15/Nov/25 10:01 AM,15/Nov/25 10:05 AM,,0,"* Given I am on the ""3. Shipping Method"" page
+* And ""Ground (0.00)"" is selected by default
+* When I click to select a different option (e.g., ""Next Day Air"")
+* And I click the ""Continue"" button
+* Then my _new_ shipping choice (""Next Day Air"") is saved
+* And I am navigated to the ""4. Payment Method"" step.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-185,,,0|i0011j:,SCRUM Sprint 0,,,,,Done,15/Nov/25 10:05 AM
+Default Selection and Proceed to Payment,SCRUM-186,10349,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 10:01 AM,15/Nov/25 10:05 AM,15/Nov/25 10:01 AM,15/Nov/25 10:05 AM,,0,"* Given I have successfully completed the ""Shipping Address"" step
+* When the ""3. Shipping Method"" page loads
+* Then a default shipping method (e.g., ""Ground (0.00)"") is already selected.
+* And when I click the ""Continue"" button
+* Then my shipping choice is saved
+* And I am navigated to the ""4. Payment Method"" step.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-185,,,0|i0011b:,SCRUM Sprint 0,,,,,Done,15/Nov/25 10:05 AM
+Failure - Missing Mandatory Fields,SCRUM-182,10345,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 9:42 AM,15/Nov/25 9:49 AM,15/Nov/25 9:49 AM,15/Nov/25 9:49 AM,,0,"* Given I am on the ""Checkout - Billing Address"" page
+* And I have ""New Address"" selected
+* And I leave the ""First name"", ""Country"", ""City"", ""Address 1"", ""Zip"", and ""Phone"" fields blank
+* When I click the ""Continue"" button
+* Then I remain on the ""1. Billing Address"" step
+* And the following error messages are displayed:
+** ""First name is required.""
+** ""Country is required.""
+** ""City is required.""
+** ""Street address is required.""
+** ""Zip / postal code is required.""
+** ""Phone is required.""",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-180,,,0|i0010f:,SCRUM Sprint 0,,,,,Done,15/Nov/25 9:49 AM
+Successful Address Submission,SCRUM-181,10344,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 9:42 AM,15/Nov/25 9:49 AM,15/Nov/25 9:43 AM,15/Nov/25 9:49 AM,,0,"* Given I am on the ""Checkout - Billing Address"" page
+* And I have ""New Address"" selected
+* And I have filled in all mandatory fields (First name, Last name, Email, Country, City, Address 1, Zip, Phone) with valid data
+* When I click the ""Continue"" button
+* Then my billing address is saved
+* And I am navigated to the ""2. Shipping Address"" step.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-180,,,0|i00107:,SCRUM Sprint 0,,,,,Done,15/Nov/25 9:49 AM
+Proceed to Checkout (Success),SCRUM-174,10337,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,,,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 8:47 AM,15/Nov/25 8:50 AM,15/Nov/25 8:49 AM,15/Nov/25 8:50 AM,,0,"* Given I am on the ""Shopping cart"" page
+* And I check the ""I agree with the terms of service..."" checkbox
+* When I click the ""Checkout"" button
+* Then I am redirected to the ""Checkout - Billing Address"" page.",,Project Owner,[redacted-account-id],,,,,,,,,,,,,0|i000yn:,SCRUM Sprint 0,,,,,Done,15/Nov/25 8:50 AM
+Continue Shopping,SCRUM-173,10336,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,,,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 8:47 AM,15/Nov/25 8:49 AM,15/Nov/25 8:47 AM,15/Nov/25 8:49 AM,,0,"* Given I was viewing the ""Books"" category page before I came to the cart
+* When I click the ""Continue shopping"" button
+* Then I am redirected back to the ""Books"" category page.",,Project Owner,[redacted-account-id],,,,,,,,,,,,,0|i000wj:,SCRUM Sprint 0,,,,,Done,15/Nov/25 8:49 AM
+View Reviews,SCRUM-159,10322,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],15/Nov/25 7:35 AM,15/Nov/25 7:50 AM,,15/Nov/25 7:50 AM,,0,"* Given I am on the ""Product reviews"" page
+* then I can see a list of ""Existing Reviews"" submitted by other users.",,Project Owner,[redacted-account-id],,,,,,,,,SCRUM-161,SCRUM-107,,,0|i000kz:,SCRUM Sprint 0,,,,,Done,15/Nov/25 7:50 AM
+Successfully Estimate Shipping,SCRUM-153,10284,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],14/Nov/25 10:41 PM,15/Nov/25 8:46 AM,15/Nov/25 8:44 AM,15/Nov/25 8:46 AM,,0,"* Given I am on the ""Shopping cart"" page
+* And I select ""Egypt"" from the ""Country"" dropdown
+* And I enter ""12345"" in the ""Zip / postal code"" field
+* When I click the ""Estimate shipping"" button
+* Then a list of available shipping methods (e.g., ""Ground"", ""Next Day Air"") and their prices appears below the button.",,Ahmed Amin,[redacted-account-id],,,,,,,,,,SCRUM-146,,,0|i000t7:,SCRUM Sprint 0,,,,,Done,15/Nov/25 8:46 AM
+Remove Item from Cart,SCRUM-152,10283,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],14/Nov/25 10:38 PM,15/Nov/25 8:43 AM,15/Nov/25 8:40 AM,15/Nov/25 8:43 AM,,0,"* Given I am on the ""Shopping cart"" page with ""Computing and Internet"" in it
+* When I check the ""Remove"" box for that item
+* And I click the ""Update shopping cart"" button
+* Then the page reloads
+* And the ""Computing and Internet"" item is no longer in the cart
+* And the ""Sub-Total"" and ""Total"" update (e.g., to ""0.00"" if it was the only item).",,Ahmed Amin,[redacted-account-id],,,,,,,,,,SCRUM-145,,,0|i000t2:i,SCRUM Sprint 0,,,,,Done,15/Nov/25 8:43 AM
+Update Item Quantity (Invalid - Zero/Negative),SCRUM-151,10282,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],14/Nov/25 10:37 PM,15/Nov/25 8:43 AM,15/Nov/25 8:37 AM,15/Nov/25 8:43 AM,,0,"* *Given* I am on the ""Shopping cart"" page
+* *And* ""Computing and Internet"" has a ""Qty"" of ""1""
+* *When* I change the ""Qty"" field to ""0"" (or ""-1"")
+* *And* I click the ""Update shopping cart"" button
+* *Then* the page reloads
+* *And* the ""Qty"" field is auto-corrected back to ""1"". _(Note: This is based on your ""abc"" rule. In many systems, a ""0"" would remove the item, but your system's logic appears to be ""reset to 1"".)_",,Ahmed Amin,[redacted-account-id],,,,,,,,,,SCRUM-145,,,0|i000t2:,SCRUM Sprint 0,,,,,Done,15/Nov/25 8:43 AM
+Update Item Quantity (Invalid - Text),SCRUM-150,10281,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],14/Nov/25 10:37 PM,15/Nov/25 8:43 AM,15/Nov/25 8:36 AM,15/Nov/25 8:43 AM,,0,"* *Given* I am on the ""Shopping cart"" page
+* *And* ""Computing and Internet"" has a ""Qty"" of ""1""
+* *When* I change the ""Qty"" field to ""abc""
+* *And* I click the ""Update shopping cart"" button
+* *Then* the page reloads
+* *And* the ""Qty"" field is auto-corrected back to ""1"".",,Ahmed Amin,[redacted-account-id],,,,,,,,,,SCRUM-145,,,0|i000t1:,SCRUM Sprint 0,,,,,Done,15/Nov/25 8:43 AM
+Update Item Quantity (Valid),SCRUM-149,10280,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],14/Nov/25 10:33 PM,15/Nov/25 8:43 AM,15/Nov/25 8:35 AM,15/Nov/25 8:43 AM,,0,"* *Given* I am on the ""Shopping cart"" page
+* *And* ""Computing and Internet"" has a ""Qty"" of ""1"" and a ""Total"" of ""10.00""
+* *When* I change the ""Qty"" field for that item to ""5""
+* *And* I click the ""Update shopping cart"" button
+* *Then* the page reloads
+* *And* the ""Qty"" field for the item shows ""5""
+* *And* the ""Total"" for the item shows ""50.00""
+* *And* the cart's ""Sub-Total"" and ""Total"" update to ""50.00"".",,Ahmed Amin,[redacted-account-id],,,,,,,,,,SCRUM-145,,,0|i000sz:,SCRUM Sprint 0,,,,,Done,15/Nov/25 8:43 AM
+Complex Price Calculation,SCRUM-136,10267,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],14/Nov/25 6:02 PM,15/Nov/25 8:21 AM,15/Nov/25 8:20 AM,15/Nov/25 8:21 AM,,0,"* Given I am on the product detail page and the base price is 800.00
+* When I select:
+** Processor: ""Fast"" +100.00
+** RAM: ""4 GB"" +20.00
+** HDD: ""400 GB"" +100.00
+** Software: ""Image Viewer"" +5.00
+* Then The total displayed price is updated to 1025.00
+* And Upon clicking ""Add to cart"", the product is added to the cart with the calculated final price of 1025.00.",,Ahmed Amin,[redacted-account-id],,,,,,,,,SCRUM-144,SCRUM-133,,,0|i000r3:,SCRUM Sprint 0,,,,,Done,15/Nov/25 8:21 AM
+Multiple Non-Exclusive Option Selection (Software),SCRUM-135,10266,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],14/Nov/25 6:01 PM,15/Nov/25 8:21 AM,15/Nov/25 8:19 AM,15/Nov/25 8:21 AM,,0,"* Given I am on the product detail page and the current price is 800.00
+* And No optional software is currently selected
+* When I select ""Image Viewer"" which has an extra cost of +5.00
+* And I select ""Other Office Suite"" which has an extra cost of +25.00
+* Then The displayed price is updated to 830.00
+* And Both software options remain selected (Checked).",,Ahmed Amin,[redacted-account-id],,,,,,,,,SCRUM-144,SCRUM-133,,,0|i000qv:,SCRUM Sprint 0,,,,,Done,15/Nov/25 8:21 AM
+Successful Price Update with a Single Option,SCRUM-134,10265,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],Ahmed Amin,[redacted-account-id],14/Nov/25 6:00 PM,15/Nov/25 8:21 AM,15/Nov/25 8:20 AM,15/Nov/25 8:21 AM,,0,"* Given I am on the product detail page for ""Build your own cheap computer""
+* And The base price displayed is 800.00
+* And The default options are selected (Slow Processor, 2 GB RAM, 320 GB HDD, No Software)
+* When I select the ""Fast"" Processor option with an extra cost of +100.00
+* Then The displayed price is updated to 900.00
+* And The ""Add to cart"" button remains active.",,Ahmed Amin,[redacted-account-id],,,,,,,,,SCRUM-144,SCRUM-133,,,0|i000qn:,SCRUM Sprint 0,,,,,Done,15/Nov/25 8:21 AM
+Validation Error (Missing Review Text),SCRUM-110,10241,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 3:31 PM,15/Nov/25 8:08 AM,15/Nov/25 7:56 AM,15/Nov/25 8:08 AM,,0,"* Given I am logged in on the ""Product reviews"" page
+* And I fill in the ""Review title"" and select a ""Rating""
+* But I leave the ""Review text"" field blank
+* When I click ""Submit review""
+* Then an error message appears (e.g., ""Review text is required."").",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-108,,,0|i000lj:,SCRUM Sprint 0,,,,,Done,15/Nov/25 8:08 AM
+Write Review,SCRUM-109,10240,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 3:25 PM,15/Nov/25 8:07 AM,15/Nov/25 7:55 AM,15/Nov/25 8:07 AM,,0,"* Given I am on the ""Product reviews"" page
+* Then I can see a ""Write your own review"" form (with fields for Title, Text, and Rating).
+* And I can see a list of ""Existing Reviews"" submitted by other users.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-108,,,0|i000lb:,SCRUM Sprint 0,,,,,Done,15/Nov/25 8:07 AM
+Successfully Send Email,SCRUM-106,10237,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 3:19 PM,15/Nov/25 7:22 AM,,15/Nov/25 7:22 AM,,0,"* Given I am logged in and on a product detail page
+* And I click ""Email a friend"" and fill out the required form
+* When I submit the form
+* Then I am navigated to a confirmation page
+* And I see the success message: ""Your message has been sent.""",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-104,,,0|i000kn:,SCRUM Sprint 0,,,,,Done,15/Nov/25 7:22 AM
+Add Item to Compare List,SCRUM-103,10234,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 2:38 PM,15/Nov/25 7:15 AM,,15/Nov/25 7:15 AM,,0,"* Given I am on a product detail page
+* When I click the ""Add to Compare list"" button
+* Then I am redirected to the ""Compare products"" page
+* And the product I just added is visible in the comparison list.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-102,,,0|i000jz:,SCRUM Sprint 0,,,,,Done,15/Nov/25 7:15 AM
+Validation Error (Quantity is Non-Numeric),SCRUM-101,10232,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 2:34 PM,14/Nov/25 4:52 PM,,14/Nov/25 4:52 PM,,0,"* Given I am on a product detail page
+* And I enter ""abc"" in the ""Qty"" field
+* When I click the ""Add to cart"" button
+* Then a red error bar appears at the top with the message: ""Quantity should be positive.""
+* And the item is not added to the cart.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-97,,,0|i000jj:,SCRUM Sprint 0,,,,,Done,14/Nov/25 4:52 PM
+Validation Error (Quantity is Zero),SCRUM-100,10231,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 2:33 PM,14/Nov/25 4:52 PM,,14/Nov/25 4:52 PM,,0,"* Given I am on a product detail page
+* And I enter ""0"" in the ""Qty"" field
+* When I click the ""Add to cart"" button
+* Then a red error bar appears at the top with the message: ""Quantity should be positive.""
+* And the item is not added to the cart.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-97,,,0|i000jb:,SCRUM Sprint 0,,,,,Done,14/Nov/25 4:52 PM
+Add Multiple Items Successfully,SCRUM-99,10230,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 2:33 PM,14/Nov/25 4:52 PM,,14/Nov/25 4:52 PM,,0,"* Given I am on a product detail page
+* And the ""Qty"" field is set to ""3""
+* When I click the ""Add to cart"" button
+* Then a green success bar appears at the top with the message: ""The product has been added to your shopping cart.""
+* And the ""Shopping cart(X)"" count in the page header increments by 3.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-97,,,0|i000j3:,SCRUM Sprint 0,,,,,Done,14/Nov/25 4:52 PM
+Add a Single Item Successfully,SCRUM-98,10229,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 2:33 PM,14/Nov/25 4:51 PM,,14/Nov/25 4:51 PM,,0,"* Given I am on a product detail page
+* And the ""Qty"" field is set to ""1""
+* When I click the ""Add to cart"" button
+* Then a green success bar appears at the top with the message: ""The product has been added to your shopping cart.""
+* And the ""Shopping cart(X)"" count in the page header increments by 1.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-97,,,0|i000iv:,SCRUM Sprint 0,,,,,Done,14/Nov/25 4:51 PM
+Add a Product to Cart,SCRUM-88,10219,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 10:07 AM,14/Nov/25 11:12 AM,,14/Nov/25 11:12 AM,,0,"* Given I am on the ""Books"" category page
+* When I click the ""Add to cart"" button for a product
+* Then the page reloads
+* And a green success banner appears at the top of the page with the message: ""The product has been added to your shopping cart.""
+* And the ""Shopping cart(X)"" count in the page header increments by one.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-87,,,0|i000gn:,SCRUM Sprint 0,,,,,Done,14/Nov/25 11:12 AM
+Change to List View,SCRUM-86,10217,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 9:58 AM,14/Nov/25 10:42 AM,,14/Nov/25 10:42 AM,,0,"* *Given* I am on the ""Books"" category page
+* *When* I select ""List"" from the ""View as"" dropdown
+* *Then* the page reloads
+* *And* the products are displayed in a list layout.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-84,,,0|i000g7:,SCRUM Sprint 0,,,,,Done,14/Nov/25 10:42 AM
+Sort by Price (Low to High),SCRUM-83,10214,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 9:56 AM,14/Nov/25 10:36 AM,,14/Nov/25 10:36 AM,,0,"* Given I am on the ""Books"" category page
+* When I select ""Price: Low to High"" from the ""Sort by"" dropdown
+* Then the page reloads
+* And the products are sorted by price, from lowest to highest.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-80,,,0|i000fj:,SCRUM Sprint 0,,,,,Done,14/Nov/25 10:36 AM
+Sort by Name (A to Z),SCRUM-82,10213,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 9:54 AM,14/Nov/25 10:36 AM,,14/Nov/25 10:36 AM,,0,"* Given I am on the ""Books"" category page
+* When I select ""Name: A to Z"" from the ""Sort by"" dropdown
+* Then the page reloads
+* And the products are sorted alphabetically from A to Z.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-80,,,0|i000fb:,SCRUM Sprint 0,,,,,Done,14/Nov/25 10:36 AM
+Remove Price Filter,SCRUM-79,10210,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 9:49 AM,14/Nov/25 10:23 AM,,14/Nov/25 10:23 AM,,0,"* Given I have an active price filter applied
+* When I click the ""Remove Filter"" link
+* Then the page reloads instantly
+* And the product list shows all books in the category
+* And the ""Remove Filter"" link disappears.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-77,,,0|i0001a:wzx,SCRUM Sprint 0,,,,,Done,14/Nov/25 10:23 AM
+Apply Price Filter,SCRUM-78,10209,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 9:49 AM,14/Nov/25 10:23 AM,,14/Nov/25 10:23 AM,,0,"* Given I am on the ""Books"" category page
+* When I click a price filter (e.g., ""Under 25.00"")
+* Then the page reloads instantly
+* And the product list only shows books that match that price range
+* And a ""Remove Filter"" link is displayed under the ""Filter by price"" title.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-77,,,0|i0001a:wzv,SCRUM Sprint 0,,,,,Done,14/Nov/25 10:23 AM
+Validation Error (Empty Email),SCRUM-72,10203,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 8:45 AM,14/Nov/25 9:10 AM,,14/Nov/25 9:10 AM,,0,"* Given I am on the 'Password recovery' page
+* And I leave the 'Your email address' field blank
+* When I click the 'Recover' button
+* And I see an error message: ""*Enter your email*"".",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-69,,,0|i0001a:wzi,SCRUM Sprint 0,,,,,Done,14/Nov/25 9:10 AM
+Failed Recovery Request (Email Not Found),SCRUM-71,10202,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 8:44 AM,14/Nov/25 9:10 AM,,14/Nov/25 9:10 AM,,0,"* Given I am on the 'Password recovery' page
+* And I enter a valid email address that is not registered in the system
+* When I click the 'Recover' button
+* Then no email is sent.
+* And I see a message on the page: ""Email not found.""",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-69,,,0|i0001a:wz,SCRUM Sprint 0,,,,,Done,14/Nov/25 9:10 AM
+Successful Recovery Request,SCRUM-70,10201,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],14/Nov/25 8:44 AM,14/Nov/25 9:10 AM,,14/Nov/25 9:10 AM,,0,"* Given I am on the 'Password recovery' page
+* And I enter an email address that is registered in the system
+* When I click the 'Recover' button
+* Then an email containing a password reset link is sent to my email address.
+* And I see a success message on the page: ""Email with instructions has been sent to you.""",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-69,,,0|i0001a:wy,SCRUM Sprint 0,,,,,Done,14/Nov/25 9:10 AM
+Forgot Password Link,SCRUM-46,10143,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],12/Nov/25 5:03 PM,14/Nov/25 8:22 AM,,14/Nov/25 8:17 AM,,0,,,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-35,,,0|i0001a:wv,SCRUM Sprint 0,,,,,Done,14/Nov/25 8:17 AM
+Validation Error (Empty Password),SCRUM-45,10142,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],12/Nov/25 5:02 PM,14/Nov/25 8:23 AM,,14/Nov/25 8:17 AM,,0,"* Given I am on the 'Log In' page
+* And I have entered my email
+* And I have left the 'Password' field blank
+* When I click the 'Log In' button
+* Then I am not authenticated
+* And I see an error message: ""Please enter your password.""",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-35,,,0|i0001a:wt,SCRUM Sprint 0,,,,,Done,14/Nov/25 8:17 AM
+Validation Error,SCRUM-43,10140,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],12/Nov/25 4:58 PM,14/Nov/25 8:22 AM,,14/Nov/25 8:17 AM,,0,"* Given I am on the 'Log In' page
+* And I have left the 'Email' field blank
+* When I click the 'Log In' button
+* Then I am not authenticated
+* And I see an error message: ""Please enter your email.""",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-35,,,0|i0001a:wr,SCRUM Sprint 0,,,,,Done,14/Nov/25 8:17 AM
+Unsuccessful Login,SCRUM-42,10139,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],12/Nov/25 4:51 PM,14/Nov/25 8:22 AM,,14/Nov/25 8:17 AM,,0,"* Given I am on the 'Log In' page
+* And I have entered my registered email
+* And I have entered an incorrect password
+* When I click the 'Log In' button
+* Then I am not authenticated
+* And I remain on the 'Log In' page
+* And I see an error message: ""Login was unsuccessful. Please correct the errors and try again.""",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-35,,,0|i0001a:wi,SCRUM Sprint 0,,,,,Done,14/Nov/25 8:17 AM
+Search Results Handling,SCRUM-41,10138,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],12/Nov/25 4:15 PM,14/Nov/25 7:55 AM,,12/Nov/25 5:10 PM,,0,"* *AC-3.1* The search results page must display results that are relevant to the keyword entered.
+* *AC-3.2* Each result should show at least a title, short description, and thumbnail (if applicable).
+* *AC-3.3* When there are *no matching results*, display a “No Results Found” message with:
+** Suggested popular keywords or links
+** A “Back to Home” or “Try Again” option",,QA Engineer,[redacted-account-id],,,,,,,,,,SCRUM-27,,,0|i0001a:zi,SCRUM Sprint 0,,,,,Done,12/Nov/25 5:10 PM
+Successful Login (Remember Me Checked),SCRUM-40,10137,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],12/Nov/25 3:58 PM,14/Nov/25 8:22 AM,,14/Nov/25 8:17 AM,,0,"* Given I am on the 'Log In' page
+* And I have entered my correct, registered email
+* And I have entered my correct password
+* And the ""Remember me?"" checkbox is checked
+* When I click the 'Log In' button
+* Then I am successfully authenticated
+* And I am redirected to the homepage
+* And my session will persist for 7 days.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-35,,,0|i0001a:w,SCRUM Sprint 0,,,,,Done,14/Nov/25 8:17 AM
+Successful Login,SCRUM-36,10133,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],12/Nov/25 3:43 PM,14/Nov/25 8:21 AM,,14/Nov/25 8:17 AM,,0,"* Given I am on the 'Log In' page
+* And I have entered my correct, registered email
+* And I have entered my correct password
+* And the ""Remember me?"" checkbox is unchecked
+* When I click the 'Log In' button
+* Then I am successfully authenticated
+* And I am redirected to the homepage
+* And my session will expire when I close my browser.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-35,,,0|i0001a:v,SCRUM Sprint 0,,,,,Done,14/Nov/25 8:17 AM
+Search Interaction,SCRUM-34,10131,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],12/Nov/25 3:37 PM,14/Nov/25 7:55 AM,,12/Nov/25 3:57 PM,,0,"* *AC-2.1* When the user clicks on the search bar, it should highlight or show a cursor indicating focus.
+* *AC-2.2* When the user types at least 3 characters, autocomplete suggestions should appear below the field.
+* *AC-2.3* The list of suggestions should contain up to *8 results* matching the input text.
+* *AC-2.4* Selecting a suggestion by click or keyboard navigation (↑ ↓ + Enter) should redirect the user to the corresponding search result page.
+* *AC-2.5* Pressing {{Enter}} after typing a keyword (without choosing a suggestion) should trigger a full search and redirect to the search results page.
+* *AC-2.1* When the user clicks on the search bar, it should highlight or show a cursor indicating focus.
+* *AC-2.2* When the user types at least 3 characters, autocomplete suggestions should appear below the field.
+* *AC-2.3* The list of suggestions should contain up to *8 results* matching the input text.
+* *AC-2.4* Selecting a suggestion by click or keyboard navigation (↑ ↓ + Enter) should redirect the user to the corresponding search result page.
+* *AC-2.5* Pressing {{Enter}} after typing a keyword (without choosing a suggestion) should trigger a full search and redirect to the search results page.",,QA Engineer,[redacted-account-id],,,,,,,,,,SCRUM-27,,,0|i0001a:y,SCRUM Sprint 0,,,,,Done,12/Nov/25 3:57 PM
+1. Search Bar Display,SCRUM-28,10125,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],QA Engineer,[redacted-account-id],12/Nov/25 2:15 PM,14/Nov/25 7:55 AM,,12/Nov/25 3:19 PM,,0,"* *AC-1.1* The search bar must be clearly visible in the homepage hero section or header area.
+* *AC-1.2* The placeholder text should provide a clear example (e.g., _“Search for products or services…”_).
+* *AC-1.3* The search input must be focusable by clicking or pressing the {{Tab}} key.",,QA Engineer,[redacted-account-id],,,,,,,,,,SCRUM-27,,,0|i0001a:x,SCRUM Sprint 0,,,,,Done,12/Nov/25 3:19 PM
+Optional Field,SCRUM-26,10123,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],12/Nov/25 1:58 PM,14/Nov/25 7:53 AM,,12/Nov/25 2:43 PM,,0,"* Given I am on the 'Register' page
+* And I have filled in all mandatory fields correctly
+* And I have _not_ selected a 'Gender'
+* When I click the 'Register' button
+* Then my account is created successfully.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-9,,,0|i0001a:r,SCRUM Sprint 0,,,,,Done,12/Nov/25 2:43 PM
+Invalid Password,SCRUM-25,10122,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],12/Nov/25 1:50 PM,14/Nov/25 7:53 AM,,12/Nov/25 2:38 PM,,0,"* Given I am on the 'Register' page
+* And I have filled in all mandatory fields
+* But my password is only ""123""
+* When I click the 'Register' button
+* Then my account is not created
+* And I see an error message ""Password must be at least 6 characters.""",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-9,,,0|i0001a:i,SCRUM Sprint 0,,,,,Done,12/Nov/25 2:38 PM
+Missing Mandatory Field,SCRUM-17,10114,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],12/Nov/25 11:38 AM,14/Nov/25 7:53 AM,,12/Nov/25 2:32 PM,,0,,,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-9,,,0|i0001a:,SCRUM Sprint 0,,,,,Done,12/Nov/25 2:32 PM
+Email Already Exists,SCRUM-16,10113,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],12/Nov/25 11:33 AM,14/Nov/25 7:53 AM,,12/Nov/25 2:30 PM,,0,"* Given I am on the 'Register' page
+* And I have filled in an 'Email' that already exists in the system
+* And I have filled in all other mandatory fields correctly
+* When I click the 'Register' button
+* Then my account is not created
+* And I see an error message: ""The specified email already exists.""",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-9,,,0|i00019:,SCRUM Sprint 0,,,,,Done,12/Nov/25 2:30 PM
+Passwords Do Not Match,SCRUM-15,10112,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],12/Nov/25 11:28 AM,14/Nov/25 7:53 AM,,12/Nov/25 2:28 PM,,0,"* Given I am on the 'Register' page
+* And I have filled in all mandatory fields
+* But the 'Password' and 'Confirm password' fields do not match
+* When I click the 'Register' button
+* Then my account is not created
+* And I see an error message: ""The password and confirmation password do not match.""",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-9,,,0|i00017:,SCRUM Sprint 0,,,,,Done,12/Nov/25 2:28 PM
+Successful Registration,SCRUM-11,10108,Test,Done,SCRUM,Graduation Project,software,Project Owner,[redacted-account-id],Your first project,Medium,Done,Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],Project Owner,[redacted-account-id],12/Nov/25 10:24 AM,14/Nov/25 7:52 AM,,12/Nov/25 2:20 PM,,0,"* Given I’m on the ‘Register’ page
+* And I have filled in 'First name', 'Last name', and a unique 'Email'
+* And I have filled in 'Password' and 'Confirm password' with a matching, valid password
+* When I click the 'Register' button
+* Then my account is created
+* And I see a message ""Registration complete.""
+* And I am redirected to the homepage.",,Project Owner,[redacted-account-id],,,,,,,,,,SCRUM-9,,,0|i00013:,SCRUM Sprint 0,,,,,Done,12/Nov/25 2:20 PM

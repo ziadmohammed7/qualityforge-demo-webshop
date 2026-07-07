@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="QualityForge Demo Web Shop Suite" verbose="1">
+    <listeners>
+        <listener class-name="utils.ExtentListener"/>
+    </listeners>
+
+    <test name="UI Automation Regression">
+        <classes>
+            <class name="tests.LoginTest"/>
+            <class name="tests.RegisterTest"/>
+            <class name="tests.SearchTest"/>
+            <class name="tests.CartTest"/>
+        </classes>
+    </test>
+</suite>
