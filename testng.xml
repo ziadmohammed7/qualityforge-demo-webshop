@@ -10,6 +10,7 @@
             <class name="tests.RegisterTest"/>
             <class name="tests.SearchTest"/>
             <class name="tests.CartTest"/>
+            <class name="tests.VisualEvidenceTest"/>
         </classes>
     </test>
 </suite>
