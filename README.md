@@ -1,4 +1,4 @@
-# QualityForge – Demo Web Shop QA Automation Suite
+﻿# QualityForge – Demo Web Shop QA Automation Suite
 
 ![QualityForge banner](docs/assets/banner.svg)
 
@@ -24,6 +24,51 @@ End-to-end QA portfolio project covering manual testing, Selenium UI automation,
 | Database Testing | SQL validation queries for customer/cart flows |
 | Test Management | Sanitized Jira exports for stories, tests, bugs, and DB testing |
 | Reporting | ExtentReports with screenshot capture on test failure |
+
+## Visual Evidence
+
+| Evidence | Preview |
+| --- | --- |
+| README Overview | ![README Overview](docs/screenshots/github-readme-overview.png) |
+| Extent Report Dashboard | ![Extent Report Dashboard](docs/screenshots/extent-report-dashboard.png) |
+| Extent Report Test Details | ![Extent Report Tests](docs/screenshots/extent-report-tests.png) |
+| Test Execution Summary | ![Test Execution Summary](docs/screenshots/test-execution-summary.png) |
+| Manual Test Plan | ![Test Plan Preview](docs/screenshots/test-plan-preview.png) |
+| Jira Test Management | ![Jira Evidence](docs/screenshots/jira-evidence-summary.png) |
+| Database Testing | ![Database Testing](docs/screenshots/database-testing-summary.png) |
+| API Testing | ![API Testing](docs/screenshots/api-testing-summary.png) |
+| QA Workflow | ![QA Workflow](docs/screenshots/qa-workflow-diagram.png) |
+| Automation Framework | ![Automation Framework](docs/screenshots/automation-framework-diagram.png) |
+| Project Structure | ![Project Structure](docs/screenshots/project-structure.png) |
+| GitHub Actions Workflow | ![GitHub Actions Workflow](docs/screenshots/github-actions-workflow.png) |
+
+## Test Execution Status
+
+Latest local validation: **passed** on July 8, 2026.
+
+| Metric | Result |
+| --- | ---: |
+| Total TestNG tests | 16 |
+| Passed | 14 |
+| Failed | 0 |
+| Errors | 0 |
+| Skipped | 2 |
+
+The skipped tests are valid login/logout scenarios that require `DEMO_WEBSHOP_EMAIL` and `DEMO_WEBSHOP_PASSWORD`. The visual evidence test uses only public Demo Web Shop pages and does not require credentials.
+
+Latest generated report path:
+
+```text
+target/extent-reports/extent-report-2026-07-08_00-20-53.html
+```
+
+Live public-page screenshots:
+
+| Page | Preview |
+| --- | --- |
+| Demo Web Shop homepage | ![Live Homepage](docs/screenshots/live-homepage.png) |
+| Login page without credentials | ![Login Page](docs/screenshots/login-page.png) |
+| Search results for `book` | ![Search Results](docs/screenshots/search-results.png) |
 
 ## Testing Deliverables
 
@@ -152,6 +197,22 @@ target/screenshots/
 
 Generated reports, screenshots, and Allure output are ignored from Git. See [docs/reports/README.md](docs/reports/README.md) for local report instructions.
 
+## How to Generate Reports Locally
+
+```bash
+mvn clean test
+mvn clean test -Dheadless=true
+```
+
+If Maven is not on `PATH` on Windows, use the bundled IntelliJ Maven path documented in [docs/reports/test-execution-summary.md](docs/reports/test-execution-summary.md).
+
+## How to Generate Visual Evidence
+
+1. Run the suite with `mvn clean test`.
+2. Review the generated Extent report under `target/extent-reports/`.
+3. Keep curated, redacted portfolio screenshots under `docs/screenshots/`.
+4. Do not commit raw `target/` report folders.
+
 ## CI Note
 
 GitHub Actions runs the TestNG suite headlessly against the live Demo Web Shop site. Credential-dependent tests skip automatically unless repository secrets are configured. Because the target is an external live site, occasional network or application availability issues can affect CI results.
@@ -165,11 +226,8 @@ GitHub Actions runs the TestNG suite headlessly against the live Demo Web Shop s
 - [API testing documentation](docs/api-testing/api-documentation.md)
 - [Database testing summary](docs/database-testing/database-testing-summary.md)
 - [SQL validation queries](docs/database-testing/testcases_queries.sql)
+- [Latest test execution summary](docs/reports/test-execution-summary.md)
 - [Implementation and validation report](CODEX_REPORT.md)
-
-## Visual Evidence
-
-Execution screenshots and reports are generated locally after running the suite. Curated public screenshots can be added under [docs/screenshots](docs/screenshots/) after private data is redacted.
 
 ## Security Notice
 

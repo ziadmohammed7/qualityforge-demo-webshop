@@ -2,6 +2,8 @@
 
 Reports are generated after the TestNG suite runs.
 
+The latest curated execution summary is documented in [test-execution-summary.md](test-execution-summary.md).
+
 ## ExtentReports
 
 ```text

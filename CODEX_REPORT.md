@@ -1,87 +1,131 @@
-# CODEX Report
+﻿# CODEX Report
 
 ## Summary
 
-Prepared the project as a public-ready GitHub QA portfolio repository for **QualityForge - Demo Web Shop QA Automation Suite**.
+Prepared and upgraded **QualityForge - Demo Web Shop QA Automation Suite** as a public GitHub QA portfolio repository with curated visual evidence, real test execution proof, ExtentReports previews, live public-site screenshots, and a polished README gallery.
 
-## What Was Changed
+## Repository Preparation
 
-- Flattened the Maven/TestNG automation project to the repository root.
-- Organized manual, Jira, API, database, report, screenshot, diagram, and asset evidence under `docs/`.
-- Added a professional root `README.md` with badges, architecture diagrams, execution instructions, report guidance, security notes, and portfolio evidence links.
-- Added `docs/assets/banner.svg` and Mermaid workflow diagrams under `docs/diagrams/`.
-- Added `.github/workflows/maven-tests.yml` for headless CI execution and artifact upload.
-- Added `LICENSE`, `.gitignore`, root `testng.xml`, and example runtime configuration.
+- Confirmed the repository contains `README.md`, `pom.xml`, `testng.xml`, `src/test/java`, `docs/`, `docs/assets/banner.svg`, `docs/diagrams/`, `docs/screenshots/`, and this report.
+- Confirmed the repository is initialized with Git.
+- Kept generated report folders ignored by Git and committed only curated public screenshots.
 
-## What Was Removed or Excluded
+## Automation Updates
 
-- Removed the need for the old nested project layout.
-- Excluded generated output from version control: `target/`, `allure-results/`, `allure-report/`, `test-output/`, local screenshots, logs, IDE files, and local config/secrets.
-- Excluded raw generated reports as committed evidence. Reports are generated locally or uploaded as CI artifacts.
-- Kept private Jira screenshots and invitation imagery out of the README.
+- Added `src/test/java/tests/VisualEvidenceTest.java`.
+- Added `VisualEvidenceTest` to `testng.xml`.
+- The visual test captures only public Demo Web Shop pages:
+  - Homepage
+  - Login page without credentials
+  - Search results for `book`
+  - Empty cart page
+- No real credentials or personal emails are entered by the visual evidence test.
 
-## Automation Fixes
+## Screenshots Added
 
-- Implemented `DriverFactory` with browser selection, headless support, WebDriverManager setup, and CI-friendly Chrome options.
-- Added `ConfigReader` for system property, environment variable, local config, and example config values.
-- Updated `BaseTest` to use `DriverFactory` and `ConfigReader`.
-- Removed hardcoded real credentials from login tests.
-- Credential-dependent login/logout tests now skip clearly when `DEMO_WEBSHOP_EMAIL` and `DEMO_WEBSHOP_PASSWORD` are not set.
-- Added dynamic registration data to avoid personal/static emails.
-- Implemented cart page and product listing coverage for add, update quantity, and remove flows.
-- Added ExtentReports output and screenshot capture on test failure.
-- Made browser shutdown defensive so WebDriver cleanup noise does not fail the suite.
+| Screenshot | How it was generated |
+| --- | --- |
+| `docs/screenshots/github-readme-overview.png` | Generated from README content and the existing banner asset. |
+| `docs/screenshots/extent-report-dashboard.png` | Captured from the real generated ExtentReports HTML dashboard. |
+| `docs/screenshots/extent-report-tests.png` | Captured from the real generated ExtentReports tests/details area. |
+| `docs/screenshots/test-execution-summary.png` | Generated from the latest TestNG/Surefire result and execution summary. |
+| `docs/screenshots/test-plan-preview.png` | Generated from `docs/manual-testing/test-plan-summary.md` as a public summary preview. |
+| `docs/screenshots/jira-evidence-summary.png` | Generated from sanitized Jira summary counts. |
+| `docs/screenshots/database-testing-summary.png` | Generated from database testing docs and SQL evidence scope. |
+| `docs/screenshots/api-testing-summary.png` | Generated from API testing documentation without exposing private tokens. |
+| `docs/screenshots/qa-workflow-diagram.png` | Recreated from `docs/diagrams/qa-workflow.mmd`. |
+| `docs/screenshots/automation-framework-diagram.png` | Recreated from `docs/diagrams/automation-framework.mmd`. |
+| `docs/screenshots/project-structure.png` | Generated from the current repository structure. |
+| `docs/screenshots/github-actions-workflow.png` | Generated from `.github/workflows/maven-tests.yml`. |
+| `docs/screenshots/live-homepage.png` | Captured by Selenium in `VisualEvidenceTest`. |
+| `docs/screenshots/login-page.png` | Captured by Selenium in `VisualEvidenceTest`. |
+| `docs/screenshots/search-results.png` | Captured by Selenium in `VisualEvidenceTest`. |
+| `docs/screenshots/empty-cart-page.png` | Captured by Selenium in `VisualEvidenceTest`. |
 
-## Documentation Fixes
+## README Updates
 
-- Added Markdown summaries for manual testing, Jira evidence, API documentation, database testing, reports, and screenshot handling.
-- Renamed deliverables into public-friendly lowercase/kebab-case paths.
-- Sanitized Jira CSV exports by replacing private account identifiers, private attachment URLs, person names, and credential-like placeholders with neutral values.
-- Preserved example-domain emails only where they are test data examples.
+- Added a polished **Visual Evidence** gallery near the top of the README.
+- Added **Test Execution Status** with latest local validation counts.
+- Added live public-page screenshot previews.
+- Added **How to Generate Reports Locally**.
+- Added **How to Generate Visual Evidence**.
+- Linked `docs/reports/test-execution-summary.md`.
 
-## Validation
+## Documentation Updates
 
-Validated on Windows 11 with Java 17. Maven was not on PATH, so validation used IntelliJ IDEA's bundled Maven:
+- Added `docs/reports/test-execution-summary.md`.
+- Updated `docs/reports/README.md`.
+- Replaced `docs/screenshots/README.md` with a full screenshot inventory table.
+
+## Test Results
+
+Standard Maven was attempted first but is not available on `PATH` in this shell.
+
+Validation used IntelliJ IDEA's bundled Maven:
+
+```powershell
+& 'C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1.3\plugins\maven\lib\maven3\bin\mvn.cmd' clean test
+```
+
+Latest visual-evidence suite result:
+
+- Total TestNG tests: 16
+- Passed: 14
+- Failed: 0
+- Errors: 0
+- Skipped: 2
+- Duration: 92.29 seconds
+- Extent report: `target/extent-reports/extent-report-2026-07-08_00-20-53.html`
+
+The skipped tests are valid login/logout tests that require:
+
+```text
+DEMO_WEBSHOP_EMAIL
+DEMO_WEBSHOP_PASSWORD
+```
+
+## PDF Preview Note
+
+The first attempt to capture `docs/manual-testing/test-plan.pdf` through the browser was blocked by browser URL safety policy for direct local file access. Non-browser PDF renderers/libraries were then checked and were unavailable locally:
+
+- `pdftoppm`: unavailable
+- ImageMagick `magick`: unavailable
+- Ghostscript `gswin64c`: unavailable
+- Python `fitz` / PyMuPDF: unavailable
+- Python `pdf2image`: unavailable
+- Python `PIL` / Pillow: unavailable
+
+Because no safe local PDF renderer was available, `docs/screenshots/test-plan-preview.png` is a professional summary preview generated from `docs/manual-testing/test-plan-summary.md`, not a rendered PDF page.
+
+## Security Review
+
+- Screenshots use public Demo Web Shop pages or generated summaries.
+- No screenshots from authenticated Jira, private Postman workspaces, or private browser sessions were used.
+- Jira evidence is represented by sanitized counts and summaries.
+- Credential-dependent tests skip unless credentials are provided through environment variables.
+- Safe documentation references to environment variable names are intentionally retained.
+
+## Known Non-Blocking Warnings
+
+- Selenium logs CDP warnings because local Chrome 150 is newer than the Selenium 4.25.0 devtools mapping.
+- Surefire warns about `forkCount=0`. It is retained because the current local workspace path contains a comma, which caused forked TestNG suite path parsing issues in this environment.
+
+## Manual Verification After Push
+
+- Confirm README images render correctly on GitHub.
+- Confirm GitHub Actions completes against the live Demo Web Shop site.
+- Add repository secrets `DEMO_WEBSHOP_EMAIL` and `DEMO_WEBSHOP_PASSWORD` only if valid login/logout tests should run in CI.
+- Review any future screenshots for emails, tokens, private Jira URLs, and private customer data before committing.
+
+## Commands Used
+
+```powershell
+& 'C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1.3\plugins\maven\lib\maven3\bin\mvn.cmd' clean test
+```
+
+Final validation commands to run before pushing:
 
 ```powershell
 & 'C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1.3\plugins\maven\lib\maven3\bin\mvn.cmd' -q -DskipTests package
 & 'C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1.3\plugins\maven\lib\maven3\bin\mvn.cmd' clean test
-```
-
-Final results:
-
-- `mvn -q -DskipTests package`: Passed
-- `mvn clean test`: Passed
-- TestNG summary: 15 tests, 0 failures, 0 errors, 2 skipped
-- Skipped tests: credential-dependent valid login/logout scenarios because no real credentials were configured
-- Extent report generated during validation: `target/extent-reports/extent-report-2026-07-07_23-27-18.html`
-- Failure screenshots: none generated because the final run had no failures
-
-Observed non-blocking warnings:
-
-- Selenium logged CDP warnings because local Chrome 150 is newer than the Selenium 4.25.0 devtools mapping.
-- Surefire warns about `forkCount=0`. This setting is kept because the current local workspace path contains a comma, which causes forked TestNG suite path parsing to fail on this machine. In a normal repo path such as `qualityforge-demo-webshop`, this can be revisited.
-
-## Manual Verification Still Recommended
-
-- Open the README on GitHub after pushing and confirm badge/banner/diagram rendering.
-- Add curated screenshots under `docs/screenshots/` only after redacting private data.
-- Set `DEMO_WEBSHOP_EMAIL` and `DEMO_WEBSHOP_PASSWORD` locally or as GitHub repository secrets to execute valid login/logout tests.
-- Re-run CI after pushing because the test suite depends on the live Demo Web Shop site.
-
-## PDF Preview Note
-
-The requested optional test-plan preview image was skipped. No clean PDF rendering tool was available in the local shell (`pdftoppm`, ImageMagick, Ghostscript, PyMuPDF, pdf2image, and Pillow were unavailable), so the Markdown test plan summary remains the public preview.
-
-## Git Note
-
-This folder is not currently initialized as a Git repository, so `git status` cannot report a clean worktree yet. The project is ready for:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: QA automation portfolio project"
-git branch -M main
-git remote add origin https://github.com/USERNAME/qualityforge-demo-webshop.git
-git push -u origin main
 ```
